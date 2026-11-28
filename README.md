@@ -1,16 +1,18 @@
-## Hi there 👋
+### hi, i'm abdullah 👋
 
-<!--
-**wali-hu/wali-hu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+privacy protocol engineer. i build systems where users trust the protocol, not the operator.
 
-Here are some ideas to get you started:
+curiosity took me from solidity → native rust on solana → zk circuits → fhe. still going deeper.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**what i'm building**
+- **[bluff](https://github.com/wali-hu/bluff-dice)**: liar's dice where your dice stay encrypted onchain until someone calls liar (zama fhevm, erc-7984 confidential token)
+- **phantom protocol**: multi-chain private payments. groth16 circuits in circom, a staked relayer network that can't redirect funds, solidity contracts across four evm chains, an anchor port to solana
+- **solana in native rust**: no frameworks, manual account deserialization, v0 transactions with lookup tables
+
+**stack**
+rust · solidity · typescript · circom · anchor · foundry · tfhe-rs · zama fhevm
+
+**currently**
+turbin3 builders cohort (solana) · rareskills zk proofs · reading tempo and helius privacy internals
+
+[x](https://x.com/rustacean_sol) · [linkedin](https://www.linkedin.com/in/muhammad-abdullah-846765378) · abdullah.se4th@gmail.com
